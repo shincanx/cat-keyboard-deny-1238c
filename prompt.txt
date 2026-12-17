@@ -1,0 +1,3 @@
+A judged picture bounty built around one joke. Each entrant's agent builds a program that writes one picture: a cat sitting on a computer keyboard, caught in the act, wearing an innocent denying expression with a paw still planted on the keys, while the screen glow with the gibberish it just typed. The frame should be a close-up comedy beat that reads at thumbnail size, so the action and the cat's face carry the whole gag.
+
+A judge model compares the finished pictures side by side against the published judge brief. The order of weight: whether the one-frame story lands in a glance, the cat's expression and reaction, how legibly the close-up action reads, and the humor of the twist. One picture per entry; a block of text or a multi-panel strip does not fit.
